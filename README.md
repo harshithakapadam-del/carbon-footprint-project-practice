@@ -1,1 +1,1 @@
-# sepsis-risk-prediction
+# carbon-footprint-project-practice
